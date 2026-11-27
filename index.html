@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>😈 Enemigo Invisible 2026 💀</title>
+<style>
+  :root { --morado:#7b2cbf; --lima:#b8f400; --fondo:#0d0a12; --carta:#1a1422; }
+  * { box-sizing:border-box; }
+  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; padding:20px;
+    font-family: "Trebuchet MS", system-ui, sans-serif; color:#eee;
+    background: radial-gradient(circle at 50% 0%, #3c1361 0, var(--fondo) 65%); }
+  .tarjeta { background:var(--carta); max-width:440px; width:100%; border-radius:18px; padding:34px 28px; text-align:center;
+    border:2px solid var(--morado); box-shadow:0 0 40px rgba(123,44,191,.45); }
+  h1 { margin:0 0 4px; font-size:2.1rem; color:var(--lima); letter-spacing:.5px; text-shadow:0 0 12px rgba(184,244,0,.35); }
+  .emojis { font-size:1.6rem; margin:6px 0 14px; }
+  p.sub { margin:0 0 22px; color:#bbb; }
+  input { width:100%; padding:14px; font-size:1rem; border:2px solid #3a2d4a; border-radius:10px; background:#0f0b15; color:#fff; margin-bottom:10px; }
+  input:focus { outline:none; border-color:var(--lima); }
+  #pin { text-transform:uppercase; letter-spacing:3px; text-align:center; font-size:1.2rem; }
+  button { width:100%; padding:14px; font-size:1.05rem; font-family:inherit; border:0; border-radius:10px; background:var(--morado); color:#fff; cursor:pointer; font-weight:bold; }
+  button:disabled { opacity:.6; cursor:wait; }
+  .oculto { display:none; }
+  .aviso { background:#2a1f36; border-left:4px solid var(--lima); padding:12px; border-radius:8px; text-align:left; margin-bottom:14px; font-size:.95rem; }
+  #res { margin-top:20px; min-height:24px; }
+  .nombre { font-size:2.5rem; color:var(--lima); font-weight:bold; margin:8px 0; }
+  .error { color:#ff6b6b; }
+  .link { background:none; color:#aaa; font-weight:normal; font-size:.9rem; margin-top:8px; text-decoration:underline; }
+  .nota { font-size:.85rem; color:#888; margin-top:20px; }
+</style>
+</head>
+<body>
+<main class="tarjeta">
+  <h1>Enemigo Invisible 2026</h1>
+  <div class="emojis">😈 💀 🦹 🧨 🎁</div>
+  <p class="sub">Descubre a quién te toca hacerle el peor regalo del año.</p>
+
+  <form id="f1">
+    <input id="email" type="email" placeholder="tu@correo.com" autocomplete="email" required>
+    <button type="submit">Siguiente 😈</button>
+  </form>
+
+  <form id="f2" class="oculto">
+    <div class="aviso">🔒 Este enemigo invisible está protegido. Introduce el PIN secreto que te han enviado para verlo.</div>
+    <input id="pin" type="text" placeholder="ABC-123" autocomplete="off" autocapitalize="characters" spellcheck="false" required>
+    <button id="btn" type="submit">Revelar a mi víctima 💀</button>
+    <button type="button" class="link" id="volver">← Cambiar correo</button>
+  </form>
+
+  <div id="res" aria-live="polite"></div>
+  <p class="nota">🤫 Lo que pasa en el enemigo invisible, se queda en el enemigo invisible.</p>
+</main>
+<script>
+const DATOS = {"d26503043d76473e72646b3a825756e14c6f88c12e038817cab6f867192633b0":{"iv":"002126295015095389b2b9bd","ct":"68b0bd96233f8e9a5448f2056ae9abc89a3ccd70001618f85015a9335c1e4b900bc2655802d4bb5f9bb8be7ec0e765a0e47449ab56c615"},"6b5f713a1b3ce0632f77ef4d3e13bfb24cb94b81460992d6a49f739f2a86ab59":{"iv":"89eb47557cf56edd54852f2d","ct":"e9eefd6d9f5c8eb370365ef23d4a8dc307ba501d95aec4aaeb77ee011bdf08d4e96cd1a27b3d385837cec4f2eaeb030548b347d95be05357ae11"},"c6d6c81b6b9135471fa74e016ebe1181757eccd97b5959cf50833bbef271cfdd":{"iv":"33d77a4025642c691847c526","ct":"410395ed1bbbe8bf0b2431439b772227beec0dcc7e287237f5969521596ba36af171bbfd27de561ebd12805bfc4a7da06e1bc0eb0d934962"},"d23b8fc510fa69f12cc56db9dbd95cb46b6d196fc78c30e23be4eb546278f8b2":{"iv":"986d2a08bd3c83671798f8fd","ct":"76418f5b9b3ce6d07e472db3cf3f6df094079f4b3fef9911f6993470d09cfbb59b66923307a53483d52f7d3436792dd66b79f364a16c09a94c"},"c81e7e8bc690911bfa004f81d09a61fc73ac6a93bc7598521b20a914236f97b4":{"iv":"1fd03596476c78f2e9b5f6ba","ct":"54d15ec04b41b1146769a36f78585094ee8a8efef23c2ce2f79f4a2dc1ccfca15984707b5dd0ecf68c2f46f140b68ab712daed"},"2bbcd33b54255d4e095dfb3104fe5e16f38f8e3890d12e5beb759d5aa6643099":{"iv":"61b60930206d1a13377e2814","ct":"35f9cdef60c26d7d4d71d63f0ad809e782aa83edd4b3a9b6d19ae54400d87219615426d76c0c1a9adb8361d31d63bc"},"9e31dd13a961e29dc2f6395cf5ad7bffa14bdab69a886766e2b6f50dee950f16":{"iv":"daebc36ae066a31af025c5c6","ct":"7edf1805cd7c64fe6a6e14dd3b63118639df08b668767cb8add839443789272c547d93b25bda1b6660c9881920ed4129"},"12cf4333487b387162811d0655c7257da253950866eef05f43c69dd7d064d37a":{"iv":"9080ecb8ee983941360cd4fa","ct":"19dda6807b1d86064c3bb45d67bfe1158ee0e4070a73879e4b62ad772d131dfb41524b6a3759c84ad39628a4239c9024"},"93fbaa26aa26ca9cc2b89398dc3434ee650f1cbc38048e8557163a92ba9035fc":{"iv":"fe8192d7a2f71f8eccf8d16c","ct":"33ba768713b049acb7b0ad9e1864ab461853d9357c411b9ebabeb53a422b7ffb2cc5c9efb37ef7a48204b8d04298780463"},"d9f72f65c9be1050b1ad9deaf03f8d872c2b6f6a8543a9c5dff8145f9f37a93f":{"iv":"01108f3082cb7aa054a65431","ct":"e45be42d71e25f9c317d633c819fba444c83c95dbde663095c60852ef562cb7fa3f64837189b1f3d7add29b9d5e7e263"},"89b977638069be7b093bf5f31bb1a04aa4ea7cb6fddb0ab4d7a15250f955a029":{"iv":"7ccab81c0193bfa05b90c12e","ct":"5217e89f4f797bce6140a0f0f3ca068d45d70236bf9dd4d4520a85dc20abb0684a195964b2e4faeeab4a69a5a104ef11"},"07c3ea03bfd48b473aa3570bb962e0e86e61c727c70ab67999b30f93023ff782":{"iv":"4adb287a548331e49a589580","ct":"e057ef253ee526ff8c9da893d97e45d10b91a5dbb03375e091f0b7ab9ba68481785479cbd814950772e3449cbb1f08cdb175665a52a1"},"4aa62feea7c3a863ba23f545f25e53c30872216c4e568434d6c368a08f077def":{"iv":"27106f26e9b9fcb25cb226a1","ct":"6e9e3953d3d8dac22c7ed4fb8a2bc65fbc5ef70c1a222b94557bbbbef614cefcb6679fd8457487b8cb1f1eeedd4093"},"9813f5137920f7814e8121eaaeda537e3969253fcac056c1e7ebf896230068e7":{"iv":"9cce1fdea59cae15dae3dd83","ct":"269d53fcfcf482af8bf640058be19be58cebea92658095ec14b4fd3c723d0950d446e7dbcace2484c5b2cef29f64631433f5d89bfb9ef7312edc"},"1008c533b3cba8641628e3c11f0eb102b4e1c0488bb92c9ccf2e53b4caf4eb76":{"iv":"975d8e9f2943e9e5207cfe1a","ct":"7e02fa137e78922a7e1aa57c27e830288b6a0ef99c21d650c843d0e46006a38cfefcaa9416e4246348934be5b340a47cf130ecfd"}};
+const SAL = "enemigo-invisible-2026";
+const enc = new TextEncoder();
+const hex = b => [...new Uint8Array(b)].map(x => x.toString(16).padStart(2,"0")).join("");
+const unhex = h => new Uint8Array(h.match(/../g).map(x => parseInt(x,16)));
+const $ = id => document.getElementById(id);
+let actual = null, email = "", fallos = 0;
+const msg = (t, cls) => { $("res").innerHTML = ""; const p = document.createElement("p"); if (cls) p.className = cls; p.textContent = t; $("res").append(p); };
+
+$("f1").addEventListener("submit", async e => {
+  e.preventDefault();
+  email = $("email").value.trim().toLowerCase();
+  const id = hex(await crypto.subtle.digest("SHA-256", enc.encode(SAL + ":" + email)));
+  actual = DATOS[id];
+  if (!actual) { msg("Ese correo no está en el sorteo. Revisa que esté bien escrito.", "error"); return; }
+  $("res").innerHTML = ""; $("f1").classList.add("oculto"); $("f2").classList.remove("oculto"); $("pin").focus();
+});
+$("volver").addEventListener("click", () => { $("f2").classList.add("oculto"); $("f1").classList.remove("oculto"); $("pin").value = ""; $("res").innerHTML = ""; });
+
+$("f2").addEventListener("submit", async e => {
+  e.preventDefault();
+  const pin = $("pin").value.toUpperCase().replace(/[^A-Z0-9]/g, "");
+  const btn = $("btn"); btn.disabled = true; msg("Consultando al lado oscuro…");
+  try {
+    if (fallos >= 3) await new Promise(r => setTimeout(r, 2000 * (fallos - 2)));
+    const base = await crypto.subtle.importKey("raw", enc.encode(email + "|" + pin), "PBKDF2", false, ["deriveKey"]);
+    const k = await crypto.subtle.deriveKey({ name:"PBKDF2", salt:enc.encode(SAL), iterations:300000, hash:"SHA-256" },
+      base, { name:"AES-GCM", length:256 }, false, ["decrypt"]);
+    let r;
+    try { r = JSON.parse(new TextDecoder().decode(await crypto.subtle.decrypt({ name:"AES-GCM", iv:unhex(actual.iv) }, k, unhex(actual.ct)))); }
+    catch { fallos++; msg("PIN incorrecto. ¿Intentando espiar a otro? 👀", "error"); return; }
+    $("f2").classList.add("oculto"); $("res").innerHTML = "";
+    const p1 = document.createElement("p"); p1.textContent = "Muy bien, " + r.yo + ". Tu víctima es:";
+    const p2 = document.createElement("p"); p2.className = "nombre"; p2.textContent = "😈 " + r.victima + " 😈";
+    const p3 = document.createElement("p"); p3.textContent = "Que sufra. 🧨";
+    $("res").append(p1, p2, p3);
+  } finally { btn.disabled = false; }
+});
+</script>
+</body>
+</html>
